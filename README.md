@@ -3,13 +3,14 @@
 # Hi, I'm Suhejb Musliu 👋
 
 <a href="https://suhejbmusliu.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Full-Stack+Software+Engineer;Next.js+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+Node.js;Building+Zendo.mk+%E2%80%94+a+live+marketplace" alt="Full-Stack Software Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Forward+Deployed+Engineer;Full-Stack+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+PostgreSQL;Building+Sellora+%E2%80%94+e-commerce+for+businesses" alt="Forward Deployed Engineer | Full-Stack" />
 </a>
 
 <p>
   <a href="https://suhejbmusliu.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/suhejb-musliu-8875691a8"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://zendo.mk"><img src="https://img.shields.io/badge/Zendo.mk-FF6B00?style=for-the-badge&logo=shopify&logoColor=white" alt="Zendo.mk" /></a>
+  <a href="https://sellorashop.com"><img src="https://img.shields.io/badge/Sellora-FF6B00?style=for-the-badge&logo=shopify&logoColor=white" alt="Sellora" /></a>
+  <a href="https://zendo.mk"><img src="https://img.shields.io/badge/Zendo.mk-1F2937?style=for-the-badge&logo=shopify&logoColor=white" alt="Zendo.mk" /></a>
   <a href="SuhejbMusliu-CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-EA4335?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV" /></a>
 </p>
 
@@ -19,13 +20,15 @@
 
 ### About me
 
-Full-stack developer with **4 years of hands-on experience**: freelance client work since 2022 and, since December 2025, the **only developer in a four-person startup** building [Zendo.mk](https://zendo.mk), a multi-vendor marketplace live in North Macedonia.
+Forward deployed and full-stack engineer with **3+ years of hands-on experience**. I take a product and make it work for a real business: deploy it, adapt it to how that business works, and build whatever is missing.
 
+- 🛒 Built **[Sellora](https://sellorashop.com)**, an e-commerce system that each business gets as its own dedicated copy
+- 🏪 Built **[Zendo.mk](https://zendo.mk)**, a live multi-vendor marketplace, as the only developer in a four-person team
+- 💼 Freelance client work since 2023, including multilingual sites in Albanian, English, Serbian and Macedonian
 - 🛠️ Mainly **Next.js, React, TypeScript, Node.js and PostgreSQL**
 - 🎓 Computer Engineering graduate, now doing a **Master's** at International Balkan University, Skopje
-- 🌍 Built multilingual sites in Albanian, English, Serbian and Macedonian
 - 📍 Preševo, Serbia / Skopje, North Macedonia
-- 🤝 Open to **full-stack or front-end roles** in a product team
+- 🤝 Open to full-time **Forward Deployed Engineer** and **Full-Stack** roles
 
 ---
 
@@ -33,19 +36,31 @@ Full-stack developer with **4 years of hands-on experience**: freelance client w
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,html,css,threejs&perline=8" alt="Frontend" /><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,supabase,docker,vercel&perline=8" alt="Backend" /><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,figma&perline=8" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,supabase,redis,docker,vercel&perline=8" alt="Backend" /><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,figma,c&perline=8" alt="Tools" />
 </p>
 
 <p align="center">
-  <sub>Also: Framer Motion · GSAP · Clerk · JWT auth · role-based access control · REST APIs</sub>
+  <sub>Also: Clerk · JWT auth · role-based access control · REST APIs · Resend · Zod · Framer Motion · GSAP · OpenMP · MPI · CUDA</sub>
 </p>
 
 ---
 
-### 🚀 Currently building: [Zendo.mk](https://zendo.mk)
+### 🚀 Currently building: [Sellora](https://sellorashop.com)
 
-A live marketplace where verified sellers sell through one checkout with delivery across North Macedonia. I came up with the idea and built it as the team's only developer.
+A complete e-commerce system (storefront, orders, products, stock, promotions and sales reports) that each business gets as its **own dedicated copy**: its own database, auth, hosting, domain and branding, customised to how that business sells.
+
+- **Per-client deployments:** separate Supabase, Clerk, Vercel and Resend setup for every store, with a documented onboarding checklist
+- **Reusable product:** turned a live marketplace codebase into a product with industry presets and demo stores
+- **Custom integrations:** a courier adapter, so a client's own courier API plugs in without changing the core
+- **Admin for shop owners:** week-over-week sales, orders and returns, customers, suppliers and restock lists, Excel price and stock updates, coupons and campaigns
+- **Stack:** Next.js 16 · React 19 · TypeScript · PostgreSQL · Prisma 7 · Supabase · Clerk · Resend · Upstash · Vercel
+
+---
+
+### 🏪 Built before: [Zendo.mk](https://zendo.mk) · May 2026 – Dec 2026
+
+A live marketplace where verified sellers sell through one checkout with delivery across North Macedonia. I came up with the idea and built it as the team's only developer. **761 orders, 9 suppliers and 1,653 products** were managed from the platform I built.
 
 - **Storefront:** catalog, category and brand pages, variant pricing, cart, checkout and order tracking
 - **Dashboards:** role-based admin and seller panels, where each seller only sees its own data (Clerk + Supabase + app-level permissions)
@@ -58,6 +73,7 @@ A live marketplace where verified sellers sell through one checkout with deliver
 
 | Project | What it is | Stack | Live |
 |---|---|---|---|
+| **[AERIS](https://github.com/suhejbmusliu/Aeris-)** | Master's project: forecasts air pollution 72 hours ahead for Skopje's 10 municipalities; the GPU version runs about 12x faster than the sequential one | C · OpenMP · MPI · CUDA | [Code →](https://github.com/suhejbmusliu/Aeris-) |
 | **[NEXON One](https://github.com/suhejbmusliu/NEXON)** | 3D product landing page with scroll animations and a waitlist countdown | Three.js · GSAP · TypeScript | [Visit →](https://nexon-three.vercel.app) |
 | **[Shkdituria](https://github.com/suhejbmusliu/Full-Stack-Blog-Post)** | Full-stack blog with admin panel and REST API | Node.js · Express · JWT · PostgreSQL · Prisma | [Visit →](https://shkdituria.com) |
 | **[QendraERA](https://github.com/suhejbmusliu/QendraEraUpdate)** | Rehabilitation center website with an AI-based service chatbot | Next.js · React | [Visit →](https://qendraera.com) |
