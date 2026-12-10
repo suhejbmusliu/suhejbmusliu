@@ -19,27 +19,28 @@ export default function About() {
         <h2 className="text-xl font-semibold md:text-2xl">About Me</h2>
 
         <p className="mt-3 text-sm leading-relaxed text-slate-300 max-w-3xl">
-          I am a junior software developer with a strong foundation in web
-          development and hands-on experience building real-world projects using
-          React, JavaScript, and Node.js. I enjoy turning ideas into functional,
-          user-friendly applications, with a focus on clean UI, responsive
-          design, and well-structured code.
+          I'm a forward deployed and full-stack engineer with 3+ years of
+          hands-on experience. I take a product and make it work for a real
+          business: deploy it, adapt it to how that business works, and build
+          whatever is missing.
         </p>
 
         <p className="mt-3 text-sm leading-relaxed text-slate-300 max-w-3xl">
-          Through my projects, I have gained practical experience working with
-          modern frontend tools, basic backend logic, and RESTful APIs, while
-          continuously improving my problem-solving and debugging skills. I pay
-          attention to usability and performance, and I try to write code that
-          is clear, maintainable, and easy to extend.
+          Recently I built Sellora, a complete e-commerce system that each
+          business gets as its own dedicated copy, with its own database,
+          domain and branding. Before that I built Zendo.mk, a multi-vendor
+          marketplace live in North Macedonia, as the only developer in a
+          four-person team: storefront, seller and admin dashboards,
+          commissions and payouts. I've also done freelance work for clients
+          since 2023.
         </p>
 
         <p className="mt-3 text-sm leading-relaxed text-slate-300 max-w-3xl">
-          I enjoy working on practical projects, learning new technologies, and
-          challenging myself to grow with each task. I am motivated to develop
-          my skills further in a professional team environment, where I can
-          contribute, learn from others, and gain real-world experience as a
-          software developer
+          I work mainly with Next.js, React, TypeScript, Node.js and
+          PostgreSQL, and I learn fast: most of what these products needed, I
+          learned while building them. I'm open to full-time forward deployed
+          and full-stack roles where I can work close to customers and grow
+          alongside experienced engineers.
         </p>
       </div>
 
@@ -47,14 +48,17 @@ export default function About() {
       <div className="grid gap-6 md:grid-cols-2">
         {/* Education */}
         <InfoCard title="Education">
-          <p className="text-sm font-medium text-slate-100">
-            {education.degree}
-          </p>
-          <p className="mt-1 text-sm text-slate-300">{education.university}</p>
-          <p className="mt-2 text-xs text-slate-400">
-            Status: {education.status}
-          </p>
-          <p className="mt-1 text-xs text-slate-400">{education.period}</p>
+          <div className="space-y-4">
+            {education.map((e) => (
+              <div key={e.degree}>
+                <p className="text-sm font-medium text-slate-100">{e.degree}</p>
+                <p className="mt-1 text-sm text-slate-300">{e.university}</p>
+                <p className="mt-2 text-xs text-slate-400">
+                  Status: {e.status} · {e.period}
+                </p>
+              </div>
+            ))}
+          </div>
         </InfoCard>
 
         {/* Certification */}

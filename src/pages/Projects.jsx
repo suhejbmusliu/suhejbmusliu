@@ -10,6 +10,10 @@ import {
   SiPrisma,
   SiJsonwebtokens,
   SiVercel,
+  SiNextdotjs,
+  SiTypescript,
+  SiSupabase,
+  SiC,
 } from "react-icons/si";
 import { FiExternalLink, FiGithub } from "react-icons/fi";
 
@@ -24,6 +28,10 @@ const techIcons = {
   prisma: SiPrisma,
   jwt: SiJsonwebtokens,
   vercel: SiVercel,
+  next: SiNextdotjs,
+  ts: SiTypescript,
+  supabase: SiSupabase,
+  c: SiC,
 };
 
 function IconBtn({ href, label, Icon }) {
@@ -111,7 +119,7 @@ export default function Projects() {
     <div>
       <h2 className="text-xl font-semibold md:text-2xl">Projects</h2>
       <p className="mt-2 text-slate-300">
-        Some real-world projects I’ve built and deployed.
+        Products and client projects I’ve built and deployed.
       </p>
 
       <div className="mt-6 grid gap-6 sm:grid-cols-2">

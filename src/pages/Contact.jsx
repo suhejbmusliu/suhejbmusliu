@@ -39,9 +39,8 @@ export default function Contact() {
       <div>
         <h2 className="text-xl font-semibold md:text-2xl">Contact</h2>
         <p className="mt-2 text-sm text-slate-300 max-w-2xl">
-          If you’re looking for a reliable developer to build or improve your website,
-          feel free to reach out. I’m open to freelance work, collaborations,
-          and junior developer opportunities.
+          I’m open to full-time forward deployed and full-stack roles, as well
+          as freelance work and collaborations. Feel free to reach out.
         </p>
       </div>
 
@@ -104,7 +103,7 @@ export default function Contact() {
             Icon={FiPhone}
             label="Phone"
             value={profile.phone}
-            href={"tel:" + profile.phone}
+            href={"tel:" + profile.phone.split("|")[0].replace(/\s/g, "")}
           />
 
           <ContactItem

@@ -1,59 +1,64 @@
 import {
   SiHtml5,
-  SiCss3,
   SiJavascript,
+  SiTypescript,
   SiReact,
+  SiNextdotjs,
+  SiTailwindcss,
   SiFigma,
   SiNodedotjs,
   SiExpress,
   SiPostgresql,
   SiPrisma,
+  SiSupabase,
   SiGit,
-  SiGithub,
   SiDocker,
   SiPostman,
   SiVercel,
   SiJsonwebtokens,
 } from "react-icons/si";
 
-import { FiSmartphone, FiLink } from "react-icons/fi";
+import { FiLink, FiShield, FiServer } from "react-icons/fi";
 
 export const skillGroups = [
   {
     title: "Frontend",
     items: [
-      { name: "HTML5", level: 90, icon: SiHtml5 },
-      { name: "CSS3", level: 85, icon: SiCss3 },
-      { name: "JavaScript (ES6+)", level: 80, icon: SiJavascript },
-      { name: "React (Vite)", level: 70, icon: SiReact },
-      { name: "Responsive Design", level: 85, icon: FiSmartphone },
+      { name: "Next.js", level: 85, icon: SiNextdotjs },
+      { name: "React", level: 85, icon: SiReact },
+      { name: "TypeScript", level: 80, icon: SiTypescript },
+      { name: "JavaScript (ES6+)", level: 85, icon: SiJavascript },
+      { name: "Tailwind CSS", level: 85, icon: SiTailwindcss },
+      { name: "HTML5 & CSS3", level: 90, icon: SiHtml5 },
       { name: "Figma", level: 70, icon: SiFigma },
     ],
   },
   {
-    title: "Backend (Junior)",
+    title: "Backend",
     items: [
-      { name: "Node.js", level: 65, icon: SiNodedotjs },
-      { name: "Express.js", level: 65, icon: SiExpress },
-      { name: "REST APIs (basic)", level: 60, icon: FiLink },
-      { name: "JWT Auth (basic)", level: 58, icon: SiJsonwebtokens },
+      { name: "Node.js", level: 75, icon: SiNodedotjs },
+      { name: "Express.js", level: 75, icon: SiExpress },
+      { name: "REST APIs", level: 80, icon: FiLink },
+      { name: "JWT & Clerk auth", level: 75, icon: SiJsonwebtokens },
+      { name: "Role-based access control", level: 75, icon: FiShield },
     ],
   },
   {
     title: "Database",
     items: [
-      { name: "PostgreSQL (basic)", level: 55, icon: SiPostgresql },
-      { name: "Prisma ORM (basic)", level: 60, icon: SiPrisma },
+      { name: "PostgreSQL", level: 80, icon: SiPostgresql },
+      { name: "Prisma ORM", level: 80, icon: SiPrisma },
+      { name: "Supabase", level: 80, icon: SiSupabase },
     ],
   },
   {
-    title: "Tools",
+    title: "Tools & Deployment",
     items: [
-      { name: "Git", level: 75, icon: SiGit },
-      { name: "GitHub", level: 75, icon: SiGithub },
-      { name: "Docker (basic)", level: 50, icon: SiDocker },
-      { name: "Postman", level: 65, icon: SiPostman },
-      { name: "Vercel", level: 70, icon: SiVercel },
+      { name: "Git & GitHub", level: 85, icon: SiGit },
+      { name: "Vercel", level: 85, icon: SiVercel },
+      { name: "Per-client deployments", level: 75, icon: FiServer },
+      { name: "Postman", level: 70, icon: SiPostman },
+      { name: "Docker", level: 55, icon: SiDocker },
     ],
   },
 ];

@@ -62,13 +62,13 @@ export default function Home() {
         <div className="rounded-3xl border border-white/10 bg-white/5 p-5 backdrop-blur">
           <p className="text-sm leading-relaxed text-slate-200">
             <span className="font-semibold">My name is {profile.name}</span>, a
-            Junior Software Developer with a strong foundation in web
-            development and hands-on experience building real-world projects
-            using HTML, CSS, JavaScript, React, and Node.js. Highly motivated,
-            fast learner, and eager to grow professionally in a team
-            environment. Interested in developing clean, responsive, and
-            user-friendly applications while continuously improving technical
-            and problem-solving skills.
+            forward deployed and full-stack engineer with 3+ years of hands-on
+            experience. I take a product and make it work for a real business:
+            deploy it, adapt it to how that business works, and build whatever
+            is missing. I built Sellora, an e-commerce system each business
+            gets as its own copy, and Zendo.mk, a live marketplace in North
+            Macedonia, mainly with Next.js, TypeScript and PostgreSQL. I'm open
+            to full-time forward deployed and full-stack roles.
           </p>
 
           {/* Icon row */}
@@ -97,7 +97,7 @@ export default function Home() {
 
           {/* Little tags row (optional like screenshot) */}
           <div className="mt-5 flex flex-wrap gap-2">
-            {["Software Engineer", "Full-Stack Developer", "UI / Figma"].map(
+            {["Forward Deployed Engineer", "Full-Stack Developer", "Next.js · TypeScript · PostgreSQL"].map(
               (t) => (
                 <span
                   key={t}
@@ -120,19 +120,19 @@ export default function Home() {
 
         <div className="mt-4 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           <ServiceCard
-            title="Responsive Websites"
-            desc="Layouts that look great on mobile, tablet, and desktop."
-            Icon={FiSmartphone}
+            title="Client Deployments"
+            desc="Set up and adapt a product for each business: its own database, auth, hosting and domain."
+            Icon={FiServer}
           />
           <ServiceCard
-            title="React Interfaces"
-            desc="Reusable components, smooth UI, and clean structure."
+            title="Full-Stack Web Apps"
+            desc="Next.js and TypeScript apps with PostgreSQL, Prisma, role-based access and admin dashboards."
             Icon={FiLayout}
           />
           <ServiceCard
-            title="APIs & Backend (Junior)"
-            desc="Basic REST APIs with Node/Express and simple authentication."
-            Icon={FiServer}
+            title="Responsive Websites"
+            desc="Fast, multilingual sites that look great on mobile, tablet and desktop."
+            Icon={FiSmartphone}
           />
         </div>
       </div>
