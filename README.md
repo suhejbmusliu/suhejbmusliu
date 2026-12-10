@@ -73,11 +73,11 @@ A live marketplace where verified sellers sell through one checkout with deliver
 
 | Project | What it is | Stack | Live |
 |---|---|---|---|
-| **[AERIS](https://github.com/suhejbmusliu/Aeris-)** | Master's project: forecasts air pollution 72 hours ahead for Skopje's 10 municipalities; the GPU version runs about 12x faster than the sequential one | C · OpenMP · MPI · CUDA | [Code →](https://github.com/suhejbmusliu/Aeris-) |
+| **[AERIS](https://github.com/suhejbmusliu/aeris)** | Master's project: forecasts air pollution 72 hours ahead for Skopje's 10 municipalities; the GPU version runs about 12x faster than the sequential one | C · OpenMP · MPI · CUDA | [Code →](https://github.com/suhejbmusliu/aeris) |
 | **[NEXON One](https://github.com/suhejbmusliu/NEXON)** | 3D product landing page with scroll animations and a waitlist countdown | Three.js · GSAP · TypeScript | [Visit →](https://nexon-three.vercel.app) |
-| **[Shkdituria](https://github.com/suhejbmusliu/Full-Stack-Blog-Post)** | Full-stack blog with admin panel and REST API | Node.js · Express · JWT · PostgreSQL · Prisma | [Visit →](https://shkdituria.com) |
-| **[QendraERA](https://github.com/suhejbmusliu/QendraEraUpdate)** | Rehabilitation center website with an AI-based service chatbot | Next.js · React | [Visit →](https://qendraera.com) |
-| **[Keramika DOO](https://github.com/suhejbmusliu/keramika)** | Trilingual corporate website with a quote-request form | React · TypeScript · Framer Motion | [Visit →](https://keramika-vert.vercel.app) |
+| **[Shkdituria](https://github.com/suhejbmusliu/Full-Stack-Blog-Post)** | Full-stack blog with admin panel and REST API | Node.js · Express · JWT · MySQL | [Visit →](https://shkdituria.com) |
+| **[QendraERA](https://github.com/suhejbmusliu/QendraEraUpdate)** | Child development centre website with an AI chatbot and a PHP appointment form | HTML · CSS · JavaScript · PHP | [Visit →](https://qendraera.com) |
+| **[Keramika DOO](https://github.com/suhejbmusliu/keramika)** | Trilingual corporate website with gallery, FAQ and language switcher | React · TypeScript · Tailwind · Framer Motion | [Visit →](https://keramika-vert.vercel.app) |
 | **[Bi Rent](https://github.com/suhejbmusliu/birent)** | Bilingual car rental landing page | Next.js · TypeScript · Tailwind | [Visit →](https://birent.vercel.app) |
 | **[Saqipi Construction](https://github.com/suhejbmusliu/saqipiconstruction)** | Company website with reusable React components | React | [Visit →](https://saqipiconstruction.vercel.app) |
 | **PandaMind** | Animated, responsive company website | React | [Visit →](https://pandamind.vercel.app) |
@@ -91,19 +91,6 @@ A live marketplace where verified sellers sell through one checkout with deliver
 - **Master of Computer Engineering** (in progress) · International Balkan University, Skopje · 2026 – present
 - **Bachelor of Computer Engineering** · International Balkan University, Skopje · 2021 – 2026
 - **Full-Stack Web Developer Program** (6 months) · PERPROGRAMERA · 2023
-
----
-
-### GitHub activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=suhejbmusliu&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suhejbmusliu&layout=compact&hide_border=true&theme=github_dark&langs_count=6" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=suhejbmusliu&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
-</p>
 
 ---
 
